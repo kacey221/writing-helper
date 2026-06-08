@@ -1,0 +1,4 @@
+interface:
+  display_name: "Writing helper"
+  short_description: "Turns idea fragments into reflective essay drafts"
+  default_prompt: "Use $writing-helper to turn this inspiration fragment into a reflective WeChat article draft in my voice."
